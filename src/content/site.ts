@@ -17,16 +17,16 @@ export const siteConfig = {
   },
 
   contact: {
-    whatsappNumber: "918512075812",
-    whatsappDisplay: "+91 85120 75812",
-    callNumber: "+918512075812",
-    callDisplay: "+91 85120 75812",
+    whatsappNumber: "919460147576",
+    whatsappDisplay: "+91 94601 47576",
+    callNumber: "+919460147576",
+    callDisplay: "+91 94601 47576",
     email: "sales@medallionavenue.in",
     emailIsPlaceholder: true,
   },
 
   social: {
-    whatsapp: "https://wa.me/918512075812",
+    whatsapp: "https://wa.me/919460147576",
     facebook: "https://facebook.com/medallionavenue",
     instagram: "https://instagram.com/medallionavenue",
     isPlaceholder: true,

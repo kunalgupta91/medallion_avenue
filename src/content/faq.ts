@@ -32,7 +32,7 @@ export const faqs = [
   {
     question: "How can I book a site visit or get the brochure?",
     answer:
-      "Use the \"Book Site Visit\" or \"Download Brochure\" buttons on this site, or message us directly on WhatsApp at +91 78400 81118 and our sales team will assist you.",
+      "Use the \"Book Site Visit\" or \"Download Brochure\" buttons on this site, or message us directly on WhatsApp at +91 94601 47576 and our sales team will assist you.",
   },
   {
     question: "What parking is available?",
